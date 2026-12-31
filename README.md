@@ -1,16 +1,68 @@
-## Hi there 👋
 
-<!--
-**surendra2522/surendra2522** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Surendra</h1>
+<h3 align="center">AI & Data Science Student | Aspiring Software Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/surendra2522">
+    <img src="https://komarev.com/ghpvc/?username=surendra2522&label=Profile%20Views&color=blue&style=flat" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Final-year B.Tech student in Artificial Intelligence and Data Science.
+- 💻 Interested in Software Development and Problem Solving.
+- 🌱 Currently learning Python, SQL, Java and Cloud Fundamentals.
+- 🚀 Building practical projects using Machine Learning and Web Technologies.
+- 📍 Based in Chennai, India.
+
+## 🛠️ Technical Skills
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github" />
+</p>
+
+**Other Skills:** SQL, Machine Learning, Deep Learning, DBMS, Power BI, Excel.
+
+## 🚀 Featured Projects
+
+### 1. FoodShare AI
+AI-Enabled Smart Food Redistribution System.
+
+- Connects food donors with nearby NGOs.
+- Location-based food matching.
+- Freshness tracking and donation management.
+
+[View Repository](https://github.com/surendra2522/FoodShare-AI) |
+[Live Demo](https://foodshare-rose.vercel.app/)
+
+### 2. Student Performance Analysis and Prediction
+
+Machine Learning project for analyzing and predicting student performance.
+
+- Analyzes attendance and internal marks.
+- Data preprocessing and exploratory data analysis.
+- Machine Learning-based performance prediction.
+
+[View Repository](https://github.com/surendra2522/STUDENT_PERFORMANCE)
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=surendra2522&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surendra2522&layout=compact&theme=tokyonight" />
+</p>
+
+## 🤝 Connect With Me
+
+<p>
+<a href="https://www.linkedin.com/in/surendra-jangili-031b69323">LinkedIn</a> |
+<a href="mailto:jangilisurendra25@gmail.com">Email</a> |
+<a href="https://github.com/surendra2522">GitHub</a>
+</p>
+
+---
+<p align="center">⭐ Thanks for visiting my profile!</p>
