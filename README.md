@@ -29,16 +29,15 @@
 
 ## 🚀 Featured Projects
 
-### 🍱 FoodShare AI
+### 🍃 FOODSHARE
 
-**AI-Enabled Smart Food Redistribution System**
+Food Redistribution Platform
 
 - Connects food donors with nearby NGOs.
-- Location-based food matching.
-- Freshness tracking and donation management.
-- Priority alerts and chatbot features.
+- Helps manage surplus food donations.
+- Supports food redistribution to reduce food waste.
 
-🔗 [GitHub Repository](https://github.com/surendra2522/FoodShare-AI)
+🔗 [GitHub Repository](https://github.com/surendra2522/FOODSHARE)
 
 🌐 [Live Demo](https://foodshare-rose.vercel.app/)
 
