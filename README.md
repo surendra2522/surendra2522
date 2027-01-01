@@ -56,23 +56,20 @@
 ---
 
 ## 🤝 Connect With Me
+## 📫 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/surendra-jangili-031b69323">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+<p align="left">
+  <a href="https://www.linkedin.com/in/surendra-jangili-031b69323" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-
   <a href="mailto:jangilisurendra25@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
-
   <a href="https://github.com/surendra2522">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
----
+🌐 **Portfolio:** Coming soon
 
-<h3 align="center">⭐ Thanks for visiting my profile!</h3>
-
-<p align="center">Always learning | Always building | Always improving 🚀</p>
+💼 Open to entry-level software development opportunities.
