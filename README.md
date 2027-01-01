@@ -54,6 +54,7 @@ Food Redistribution Platform
 
 ---
 
+
 ## 📫 Connect With Me
 
 <p align="left">
@@ -66,12 +67,6 @@ Food Redistribution Platform
   <a href="https://github.com/surendra2522">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-</p>
-
-🌐 **Portfolio:** Coming soon
-
-💼 Open to entry-level software development opportunities.
-
 </p>
 
 🌐 **Portfolio:** Coming soon
