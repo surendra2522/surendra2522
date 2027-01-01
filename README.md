@@ -69,6 +69,6 @@ Food Redistribution Platform
   </a>
 </p>
 
-🌐 **Portfolio:** Coming soon
+🌐 **Portfolio:** [View My 3D Portfolio](https://surendra-portfolio-pcd94oz3y-surendra2522s-projects.vercel.app/)
 
 💼 Open to entry-level software development opportunities.
