@@ -56,7 +56,6 @@
 ---
 
 ## 🤝 Connect With Me
-## 📫 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/surendra-jangili-031b69323" target="_blank">
